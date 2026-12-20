@@ -34,3 +34,13 @@ LevelYourAlt.MailOverflowItems = 1
 # max value for their new level after a boost.
 # Default: 1
 LevelYourAlt.LearnWeaponSkills = 1
+
+# If 1, the module teaches level-appropriate class spells after boosting by
+# learning available class-trainer spells and class quest reward spells.
+# Default: 1
+LevelYourAlt.LearnClassSpells = 1
+
+# If 1, the module attempts to apply a talent template from the
+# `mod_lya_talents` table for the chosen boost profile.
+# Default: 1
+LevelYourAlt.ApplyTalentTemplates = 1

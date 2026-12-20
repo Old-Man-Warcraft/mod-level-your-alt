@@ -1,3 +1,8 @@
+# Current cores discover src/ and conf/ automatically. Keep the legacy loader for older cores only.
+if(COMMAND GetModuleSourceList)
+  return()
+endif()
+
 AC_ADD_SCRIPT("${CMAKE_CURRENT_LIST_DIR}/src")
 
 AC_ADD_SCRIPT_LOADER("mod_level_your_alt" "${CMAKE_CURRENT_LIST_DIR}/src/loader.h")
